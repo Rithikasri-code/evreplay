@@ -1,0 +1,10 @@
+{"offset": 0, "event_type": "deposit", "payload": {"amount": 1000}, "timestamp": "2024-01-01T10:00:00Z"}
+{"offset": 1, "event_type": "withdrawal", "payload": {"amount": 200}, "timestamp": "2024-01-01T11:00:00Z"}
+{"offset": 2, "event_type": "deposit", "payload": {"amount": 500}, "timestamp": "2024-01-01T12:00:00Z"}
+{"offset": 3, "event_type": "withdrawal", "payload": {"amount": 100}, "timestamp": "2024-01-01T13:00:00Z"}
+{"offset": 4, "event_type": "freeze", "payload": {}, "timestamp": "2024-01-01T14:00:00Z"}
+{"offset": 5, "event_type": "unfreeze", "payload": {}, "timestamp": "2024-01-01T15:00:00Z"}
+{"offset": 6, "event_type": "deposit", "payload": {"amount": 300}, "timestamp": "2024-01-01T16:00:00Z"}
+{"offset": 7, "event_type": "withdrawal", "payload": {"amount": 50}, "timestamp": "2024-01-01T17:00:00Z"}
+{"offset": 8, "event_type": "deposit", "payload": {"amount": 150}, "timestamp": "2024-01-01T18:00:00Z"}
+{"offset": 9, "event_type": "freeze", "payload": {}, "timestamp": "2024-01-01T19:00:00Z"}
